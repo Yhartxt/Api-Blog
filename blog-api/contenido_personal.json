@@ -1,0 +1,166 @@
+{
+  "cursos": [
+    {
+      "titulo": "Lugar 56 en el concurso de programación de ANIEI",
+      "emisor": "ANIEI",
+      "fecha": "2025-09",
+      "descripcion": "Viajé con mi equipo a Guadalajara para participar en el concurso nacional de programación de ANIEI. Obtuvimos el lugar 56.",
+      "imagenUrl": "/img/aniei.png"
+    },
+    {
+      "titulo": "Curso de AWS",
+      "emisor": "AWS",
+      "fecha": "2026-06",
+      "descripcion": "Realicé un curso de AWS patrocinado por la escuela, donde conocí sus servicios y costos.",
+      "imagenUrl": "/img/aws.png"
+    },
+    {
+      "titulo": "Curso de Linux · Cisco",
+      "emisor": "Cisco",
+      "fecha": "2026-06",
+      "descripcion": "Aprendí a usar Linux, manejar archivos y carpetas y trabajar con sus funciones básicas.",
+      "imagenUrl": "/img/cisco.png"
+    },
+    {
+      "titulo": "Internet de las cosas · Cisco",
+      "emisor": "Cisco",
+      "fecha": "2026-04",
+      "descripcion": "Aprendí sobre el internet de las cosas, el ancho de banda y las tecnologías que permiten conectar dispositivos.",
+      "imagenUrl": "/img/cisco.png"
+    }
+  ],
+  "aprendiendo": [
+    {
+      "titulo": "Apps Android con Kotlin",
+      "descripcion": "Estoy aprendiendo a crear aplicaciones en Android Studio, tanto en clase como por mi cuenta. Exploro los detalles técnicos y la arquitectura MVVM.",
+      "etiquetas": [
+        "Kotlin",
+        "Android"
+      ]
+    },
+    {
+      "titulo": "Desarrollo web",
+      "descripcion": "Conozco las bases de HTML, CSS y JavaScript. Me gusta diseñar y darle un toque personal a mis páginas y aplicaciones.",
+      "etiquetas": [
+        "HTML",
+        "CSS",
+        "JS"
+      ]
+    },
+    {
+      "titulo": "Bases de datos",
+      "descripcion": "Es el área en la que más me desempeño y una de las que más disfruto: el análisis, el modelado y la obtención de datos.",
+      "etiquetas": [
+        "SQL",
+        "Modelado"
+      ]
+    },
+    {
+      "titulo": "C#",
+      "descripcion": "Es mi lenguaje de programación favorito y el que más domino. He creado aplicaciones sencillas y, con un equipo, un panel para controlar temperatura, peso y tiempo de un elevador.",
+      "etiquetas": [
+        "C#"
+      ]
+    },
+    {
+      "titulo": "Arduino IDE",
+      "descripcion": "Estoy aprendiendo a conectarlo con C# y Python para crear paneles de control de circuitos.",
+      "etiquetas": [
+        "Arduino",
+        "C#",
+        "Python"
+      ]
+    },
+    {
+      "titulo": "Java",
+      "descripcion": "Lo aprendí para desarrollar APIs y algunas interfaces gráficas. Aunque no es mi área principal, me siento cómodo utilizándolo.",
+      "etiquetas": [
+        "Java"
+      ]
+    },
+    {
+      "titulo": "Kotlin",
+      "descripcion": "Estoy comenzando con este lenguaje y lo utilizo para desarrollar aplicaciones en Android Studio.",
+      "etiquetas": [
+        "Kotlin"
+      ]
+    }
+  ],
+  "hobbies": [
+    {
+      "nombre": "Fotografía",
+      "descripcion": "Me gusta observar lo que pasa a mi alrededor y fotografiar momentos que me parecen especiales o inesperados.",
+      "fotos": [
+        {
+          "alt": "Foto tomada en la presa chicoasen",
+          "url": "/img/foto-1.JPG"
+        },
+        {
+          "alt": "Descripción de la foto 2",
+          "url": "/img/foto-2.JPG"
+        },
+        {
+          "alt": "Descripción de la foto 3",
+          "url": "/img/foto-3.JPG"
+        },
+        {
+          "alt": "Descripción de la foto 4",
+          "url": "/img/foto-4.JPG"
+        }
+      ]
+    }
+  ],
+  "contactos": [
+    {
+      "nombre": "LinkedIn",
+      "detalle": "Perfil profesional",
+      "url": "https://mx.linkedin.com/"
+    },
+    {
+      "nombre": "Computrabajo",
+      "detalle": "Mi currículum",
+      "url": "https://www.computrabajo.com.mx/"
+    },
+    {
+      "nombre": "GitHub",
+      "detalle": "Mis proyectos",
+      "url": "https://github.com/Yhartxt/-Blog"
+    },
+    {
+      "nombre": "Instagram",
+      "detalle": "@https_dz_",
+      "url": "https://www.instagram.com/https_dz_"
+    },
+    {
+      "nombre": "Facebook",
+      "detalle": "Diego Solis Ruz",
+      "url": "https://www.facebook.com/share/1DZtMjQGaX/"
+    }
+  ],
+  "posts": [
+    {
+      "titulo": "Mi primera entrada",
+      "categoria": "General",
+      "fecha": "2026-10-06",
+      "contenido": "Bienvenido a mi blog. Aquí iré compartiendo lo que hago y los avances de mis proyectos."
+    },
+    {
+      "titulo": "Empezando con Kotlin en Android Studio",
+      "categoria": "Kotlin",
+      "fecha": "2026-10-01",
+      "contenido": "Estoy dando mis primeros pasos con aplicaciones Android. Estoy aprendiendo MVVM, el uso básico de composables y cómo organizar mejor mis proyectos."
+    },
+    {
+      "titulo": "Mi proyecto integrador",
+      "categoria": "Universidad",
+      "fecha": "2026-06-01",
+      "contenido": "Junto a un equipo creamos un software de administración para una empresa de cursos de regularización."
+    },
+    {
+      "titulo": "Mi aplicación de calendario en Android",
+      "categoria": "Android",
+      "fecha": "2026-10-21",
+      "contenido": "Creé una aplicación de calendario en Android. Tendrá próximas actualizaciones; por ahora sigue siendo un proyecto en desarrollo al que quiero dedicarle más tiempo."
+    }
+  ]
+}
